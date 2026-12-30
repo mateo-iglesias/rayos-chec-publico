@@ -4,6 +4,8 @@
 
 Análisis de los circuitos eléctricos de la zona de Caldas, Colombia, con datos abiertos.
 
+**Página web:** [rayos.mekanoplus.tech](https://rayos.mekanoplus.tech/)
+
 **Autor:** Mateo Iglesias
 
 > **Proyecto independiente con datos públicos.** No está afiliado a la CHEC ni cuenta con su respaldo.
