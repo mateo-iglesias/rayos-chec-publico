@@ -54,7 +54,7 @@ dia = rel["B. estricto: circuito + mes calendario + usuarios"]["dias_con_rayos"]
 muni = rob["D. circuito + municipio-mes | no programados"]["dias_con_rayos"]
 
 st.title("Rayos y cortes de energía en los circuitos de Caldas")
-st.caption("Proyecto independiente con datos públicos, sin vínculo con la CHEC. Cortes y rayos: octubre de 2014 a enero de 2020.")
+st.caption("Por **Mateo Iglesias**. Proyecto independiente con datos públicos, sin vínculo con la CHEC. Cortes y rayos: octubre de 2014 a enero de 2020.")
 
 a, b, d = st.columns(3)
 a.metric("Cortes no programados por cada día más con rayos", f"+{num(dia[0])} %", help=f"Margen del 95 %: {num(dia[1])} % a {num(dia[2])} %. Por usuario y mes.")
