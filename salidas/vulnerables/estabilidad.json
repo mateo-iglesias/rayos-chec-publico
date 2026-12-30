@@ -1,0 +1,12 @@
+{
+ "n": 199,
+ "correlacion_extra_1a_2a_mitad": 0.39,
+ "correlacion_pendiente_1a_2a_mitad": 0.21,
+ "top20_1a_mitad_que_repite": 7,
+ "esperado_al_azar": 2.0,
+ "extra_2a_mitad_top20_previo": 1.2,
+ "extra_2a_mitad_resto": 0.79,
+ "correlacion_con_circuito_anio": 0.94,
+ "top20_comun_con_circuito_anio": 12,
+ "correlacion_extra_vs_cortes_promedio": 0.81
+}

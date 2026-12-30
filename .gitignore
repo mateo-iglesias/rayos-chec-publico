@@ -1,0 +1,30 @@
+# Datos crudos y descargas
+datos/
+data/
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.zip
+
+# Entorno virtual y Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Credenciales
+.env
+.env.*
+*.pem
+*.key
+credentials*
+credenciales*
+secrets*
+.streamlit/secrets.toml
+mapa.html
+
+# Resultados propios que sí se guardan
+!salidas/vulnerables/*.csv
+!salidas/tablero/*.csv

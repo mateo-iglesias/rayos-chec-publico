@@ -1,0 +1,54 @@
+{
+  "horizonte_dias": 1,
+  "ventana_dias": 180,
+  "circuitos_prueba": 330,
+  "arboles": 98,
+  "prueba": "2023-01-01 a 2024-09-30",
+  "tasa_base": 0.17,
+  "modelo": {
+    "ROC_AUC": 0.794,
+    "PR_AUC": 0.43,
+    "Brier": 0.1175,
+    "captura_top20": 0.457
+  },
+  "promedio_del_mes": {
+    "ROC_AUC": 0.771,
+    "PR_AUC": 0.399,
+    "Brier": 0.121,
+    "captura_top20": 0.458
+  },
+  "igual_que_ultimo_dato": {
+    "ROC_AUC": 0.618,
+    "PR_AUC": 0.241,
+    "Brier": 0.2156,
+    "captura_top20": 0.312
+  },
+  "IC95_modelo_menos_promedio": {
+    "PR_AUC": [
+      0.016,
+      0.0457
+    ],
+    "Brier": [
+      -0.0054,
+      -0.0018
+    ],
+    "captura_top20": [
+      -0.0038,
+      0.0029
+    ]
+  },
+  "IC95_modelo_menos_ultimo": {
+    "PR_AUC": [
+      0.174,
+      0.2004
+    ],
+    "Brier": [
+      -0.1082,
+      -0.0899
+    ],
+    "captura_top20": [
+      0.1369,
+      0.1559
+    ]
+  }
+}
